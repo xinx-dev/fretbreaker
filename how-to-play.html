@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to play FretBreaker</title>
+<meta name="description" content="What you need to play, how to add custom Rocksmith songs and Clone Hero charts, how to import tabs, and how to adjust them.">
+<link rel="canonical" href="https://xinx-dev.github.io/fretbreaker/how-to-play.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="How to play FretBreaker">
+<meta property="og:description" content="What you need to play, how to add custom Rocksmith songs and Clone Hero charts, how to import tabs, and how to adjust them.">
+<meta property="og:url" content="https://xinx-dev.github.io/fretbreaker/how-to-play.html">
+<meta property="og:image" content="https://xinx-dev.github.io/fretbreaker/pics/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="pics/icon.png">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top wrap"><a href="index.html"><img src="pics/logo.webp" width="900" height="641" alt="FretBreaker, home"></a><nav class="b" aria-label="Main"><a href="index.html">The game</a><a href="how-to-play.html" aria-current=page>How to play</a><a href="index.html#download">Download</a><a href="support.html">Support</a></nav></header>
+<main id="main" class="wrap">
+<div style="padding-block:44px 72px"><h1 class="tilt" style="font-size:clamp(46px,7vw,100px)">How to play</h1><p class="intro" style="margin-top:44px">From plugging in to fixing a wrong note in a tab.</p></div>
+<div class="guide">
+<nav class="toc" aria-label="On this page"><ol>
+<li><a href="#need">What you need</a></li><li><a href="#setup">Set it up</a></li><li><a href="#songs">Add songs</a></li><li><a href="#tabs">Import a tab</a></li><li><a href="#adjust">Adjust a chart</a></li><li><a href="#help">If something's wrong</a></li></ol></nav>
+<div>
+
+<section class="part" id="need">
+<h2>What you need</h2>
+<p class="must">You need a real guitar or bass, a MIDI keyboard, or an electronic drum kit. Plastic guitar controllers don't work.</p>
+<div class="tbl"><table><thead><tr><th scope="col">To play</th><th scope="col">Instrument</th><th scope="col">How it connects</th></tr></thead><tbody>
+<tr><th scope="row">Guitar</th><td>A real guitar with 6, 7 or 8 strings: electric, or acoustic with a pickup</td><td>Guitar cable into an audio interface, and that into the computer</td></tr>
+<tr><th scope="row">Bass</th><td>A real bass</td><td>The same way as a guitar</td></tr>
+<tr><th scope="row">Piano</th><td>Any keyboard or digital piano that sends MIDI</td><td>USB cable, or a MIDI cable and adapter</td></tr>
+<tr><th scope="row">Drums</th><td>Any electronic kit that sends MIDI. A second kick pedal is only for Expert+</td><td>USB cable, or a MIDI cable and adapter</td></tr>
+<tr><th scope="row">Vocals</th><td>Any microphone, and headphones if you can</td><td>USB, or an input your guitar isn't using</td></tr>
+</tbody></table></div>
+<p class="note"><strong>An acoustic drum kit or piano won't work by itself.</strong> The game reads MIDI from drums and pianos. It only listens to sound from guitars, basses and voices.</p>
+<p>You also need a Windows, Mac or Linux computer. On Linux, the game uses PipeWire for sound. <a href="index.html#all-downloads">View all downloads</a></p>
+</section>
+
+<section class="part" id="setup">
+<h2>Set it up</h2>
+<p>Do this once for your instrument, then once for your screen and speakers.</p>
+<h3>Guitar or bass</h3>
+<ol class="steps"><li>Open <span class="ui">Instruments</span> and then <span class="ui">Guitar &amp; bass</span>.</li><li>Under <span class="ui">Guitar input</span>, pick the input your cable is in.</li><li>Play a few notes. If the signal bar barely moves, turn up <span class="ui">Input gain</span>.</li><li>If you hear yourself twice, turn off direct monitoring on your interface.</li></ol>
+<figure><img class="shot" src="pics/guitar-input.webp" width="1105" height="322" alt="The Guitar and bass page, with the guitar input, signal bar and input gain" loading="lazy"></figure>
+<h3>Electronic drum kit</h3>
+<ol class="steps" style="--c:var(--violet)"><li>Connect the kit, turn it on, and open <span class="ui">Instruments</span>, <span class="ui">Drum kit</span>.</li><li>Hit every pad. The drum you hit lights up.</li><li>If the wrong one lights up, click the drum it should be, then hit the pad again.</li></ol>
+<figure><img class="shot" src="pics/kit.webp" width="700" height="385" alt="The Drum kit page, with every drum and cymbal drawn as a circle" loading="lazy" style="max-width:700px"></figure>
+<h3>MIDI keyboard</h3>
+<ol class="steps" style="--c:var(--green)"><li>Connect the keyboard, turn it on, and open <span class="ui">Instruments</span>, <span class="ui">Piano</span>.</li><li>Press a key. It lights up on the screen.</li><li>Pick how many keys yours has, so exercises look like your keyboard.</li></ol>
+<h3>Line up sound and picture</h3>
+<p>Every screen and speaker adds a small delay. Open <span class="ui">Options</span>, <span class="ui">Sync timing</span> and press <span class="ui">Tap along with Space</span>. It takes under a minute.</p>
+</section>
+
+<section class="part" id="songs">
+<h2>Add songs</h2>
+<p>You add songs in the game, from your own computer. Nothing is uploaded anywhere. What you can play depends on the kind of file:</p>
+<div class="tbl"><table><thead><tr><th scope="col">Part</th><th scope="col">Custom Rocksmith song</th><th scope="col">Clone Hero chart</th><th scope="col">Tab</th></tr></thead><tbody>
+<tr><th scope="row">Guitar, bass</th><td>Yes</td><td>If it has Pro Guitar or Pro Bass parts</td><td>Yes</td></tr>
+<tr><th scope="row">Drums</th><td>No</td><td>Yes</td><td>No</td></tr>
+<tr><th scope="row">Piano</th><td>No</td><td>If it has a Pro Keys part</td><td>No</td></tr>
+<tr><th scope="row">Vocals</th><td>No, but the words show while you play</td><td>If it has lyrics</td><td>No</td></tr>
+<tr><th scope="row">Recording</th><td>Yes</td><td>Yes</td><td>With a matching Clone Hero chart</td></tr>
+</tbody></table></div>
+
+<h3>Custom Rocksmith songs</h3>
+<p>These are fan-made <strong>.psarc</strong> files for PC or Mac.</p>
+<ol class="steps"><li>Open <span class="ui">Play</span>, <span class="ui">Quickplay</span>, and go to the song list.</li><li>Press <span class="ui">Import</span> at the top right.</li><li>Drop your .psarc files, or a whole folder of them, on the window.</li></ol>
+<p>To have new ones show up by themselves, open <span class="ui">Options</span>, <span class="ui">Song folders</span> and press <span class="ui">Add a folder</span>. The game looks there each time it starts.</p>
+<p class="note"><strong>Songs you bought in Rocksmith won't open.</strong> They're copy-protected. Console versions of custom songs don't work either.</p>
+
+<h3>Clone Hero charts</h3>
+<p>The game reads <strong>.chart</strong>, <strong>.mid</strong> and <strong>.sng</strong> songs, and unlocked Rock Band <strong>_rb3con</strong> packages.</p>
+<ol class="steps" style="--c:var(--violet)"><li>If a song came as a .zip, unpack it. Keep each song's chart, song.ini and audio together in one folder.</li><li>Open <span class="ui">Options</span>, <span class="ui">Song folders</span>.</li><li>Press <span class="ui">Add a Clone Hero folder</span> and pick the folder that holds all your songs.</li></ol>
+<p>The first time it starts, the game also looks for Clone Hero and YARG folders by itself. Songs are read where they are, so leave them there.</p>
+<figure><img class="shot" src="pics/folders.webp" width="860" height="700" alt="The Song folders page, with Add a folder for tabs and Add a Clone Hero folder below it" loading="lazy" style="max-width:760px"></figure>
+<p class="note"><strong>Five-button guitar charts have no strings or frets,</strong> so you can't play them on a real guitar. Add a tab for the song instead: the chart then gives it the timing and the recording.</p>
+</section>
+
+<section class="part" id="tabs">
+<h2>Import a tab</h2>
+<div class="tbl"><table><thead><tr><th scope="col">Kind</th><th scope="col">Files</th><th scope="col">Rhythm</th></tr></thead><tbody>
+<tr><th scope="row">Tab programs</th><td>Guitar Pro 3 to 8, TuxGuitar, Power Tab, MuseScore</td><td>Exact</td></tr>
+<tr><th scope="row">Music files</th><td>MusicXML, MIDI, Rocksmith arrangements (.xml)</td><td>Exact</td></tr>
+<tr><th scope="row">Text</th><td>Typed tabs, Word, OpenDocument, RTF, or pasted text</td><td>Worked out from the spacing</td></tr>
+<tr><th scope="row">Pages</th><td>PDF, scans, screenshots and phone photos</td><td>Worked out from the spacing</td></tr>
+</tbody></table></div>
+<ol class="steps" style="margin-top:36px"><li>In the song list, press <span class="ui">Import</span>.</li><li>Press <span class="ui">Choose files</span>, drop a file on the window, or copy a tab and press <span class="ui">Paste</span>. For photos, pick every page of the song at once.</li><li>No tab yet? Type the song and press <span class="ui">Search Ultimate Guitar</span>. Your browser opens. Download a Guitar Pro tab there, or copy a text tab, and the game picks it up.</li><li>Check the title, the artist, the part and the tuning.</li><li>Press <span class="ui">Save and play</span>.</li></ol>
+<figure><img class="shot" src="pics/import.webp" width="860" height="760" alt="The Import a tab page, with Choose files, Paste and the search box" loading="lazy" style="max-width:760px"></figure>
+<h3>Play it with the real recording</h3>
+<p>If the same song is in your Clone Hero folder, the game finds it by title and artist and lines the tab up with its recording. If it isn't sure, it asks. Without a chart, the game plays the notes itself.</p>
+<p>Added the chart later? Pick the song in the list and press <span class="ui">Line up with the recording</span>.</p>
+</section>
+
+<section class="part" id="adjust">
+<h2>Adjust a chart</h2>
+<p>Pick a guitar or bass song in the list and press <kbd>D</kbd>. That opens <span class="ui">Check your song</span>, where you can change the title, the artist and the tuning, and get to the notes. Your Clone Hero files are never changed: the game keeps its own copy.</p>
+<figure><img class="shot" src="pics/review.webp" width="900" height="500" alt="The Check your song page, with Change the tab's tuning, Fix the notes and Check the tab" loading="lazy" style="max-width:760px"></figure>
+
+<h3>Line notes up with the recording</h3>
+<p>For tabs that play with a Clone Hero recording. Press <span class="ui">Check the tab</span>. The recording is at the top, the chart's notes are the diamonds, and your tab is below. Green lines are notes that match.</p>
+<ol class="steps"><li>Press <span class="ui">Next spot</span> to go to a place the game wasn't sure of. If there's no such button, it found none.</li><li>Press <kbd>Space</kbd> to listen. Switch between <span class="ui">Recording</span>, <span class="ui">Both</span> and <span class="ui">Tab</span>, and slow it to 50% if you need to.</li><li>A whole bar is off? Click its number and drag it, or press <span class="ui">Earlier</span> or <span class="ui">Later</span>.</li><li>One note is off? Click it and use the same buttons, or drag it. Type a number to change its fret.</li><li>When it sounds right, press <span class="ui">It fits</span>. At the end, press <span class="ui">Save and play</span>.</li></ol>
+<figure><img class="shot" src="pics/check-note.webp" width="1440" height="810" alt="The Check the tab page: a waveform, a row of green diamonds and a tab, joined by green lines, with one note picked" loading="lazy"><figcaption>One note is picked here, on the G string at fret 1.</figcaption></figure>
+<p style="margin-top:24px">The game doesn't notice every mistake, so listen through a song once before you trust it.</p>
+<div class="tbl"><table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody>
+<tr><td><kbd>Space</kbd></td><td>Play and stop</td></tr><tr><td><kbd>←</kbd> <kbd>→</kbd></td><td>Move what's picked by a quarter beat</td></tr><tr><td><kbd>0</kbd> to <kbd>9</kbd></td><td>Change the fret</td></tr><tr><td><kbd>Delete</kbd></td><td>Remove the note</td></tr><tr><td><kbd>Ctrl</kbd> <kbd>Z</kbd></td><td>Undo</td></tr></tbody></table></div>
+
+<h3>Fix wrong notes</h3>
+<p>Photos and scans can be misread. Press <span class="ui">Fix the notes</span>, then click a number to change it, or an empty spot on a string to add a note. <span class="ui">Hear it</span> plays about two bars.</p>
+<figure><img class="shot" src="pics/fix-notes.webp" width="1010" height="440" alt="The Fix the notes page: four bars of tab with numbers on colored strings" loading="lazy"></figure>
+
+<h3>Vocals</h3>
+<p>If a chart only has the words, the game works out the melody from the recording. Pick the song under Vocals, press <kbd>T</kbd>, then <span class="ui">Correct the notes</span> to move words up or down.</p>
+<h3>Drums and piano</h3>
+<p>The game can't edit drum or piano charts. Change those in a chart editor, save them in the same folder, and start the game again.</p>
+</section>
+
+<section class="part" id="help">
+<h2>If something's wrong</h2>
+<details><summary>The game doesn't hear my guitar</summary><p>Open <span class="ui">Instruments</span>, <span class="ui">Guitar &amp; bass</span> and check the input. Turn up the gain on your interface first, then <span class="ui">Input gain</span> in the game.</p></details>
+<details><summary>I play the right note and it counts as a miss</summary><p>Tune again: the tuner opens before every song. If you're still marked early or late, open <span class="ui">Options</span>, <span class="ui">Sync timing</span> and press <span class="ui">Tap along with my guitar</span>.</p></details>
+<details><summary>Notes reach the strings before or after I hear them</summary><p>Open <span class="ui">Options</span>, <span class="ui">Sync timing</span> and press <span class="ui">Tap along with Space</span>.</p></details>
+<details><summary>The sound crackles</summary><p>On the Guitar &amp; bass page, pick a larger <span class="ui">Buffer size</span>.</p></details>
+<details><summary>My Clone Hero song isn't in the list</summary><p>Look under the right instrument at the top of the list. A song only shows where it has a part to play. Guitar needs real strings and frets, so most charts are only under Drums. Packages with a locked recording are left out.</p></details>
+<details><summary>My .psarc won't open</summary><p>Only fan-made songs for PC or Mac open. Songs bought in Rocksmith and console versions don't.</p></details>
+<details><summary>The tuning is wrong</summary><p>Press <kbd>D</kbd> on the song, then <span class="ui">Change the tab's tuning</span>. Many charts leave out the tuning, so the game works it out by listening.</p></details>
+</section>
+</div></div>
+</main>
+<footer class="wrap"><div class="foot"><p>FretBreaker isn't connected to Rocksmith, Ubisoft, Clone Hero, Guitar Pro or Ultimate Guitar. Those names belong to their owners.</p><nav aria-label="More"><a href="how-to-play.html">How to play</a><a href="support.html">Support</a></nav></div></footer>
+<script src="site.js"></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FretBreaker, a free music game for real instruments</title>
+<meta name="description" content="A free music game you play on a real guitar, bass, MIDI keyboard or electronic drum kit, with custom Rocksmith songs, Clone Hero charts and your own tabs.">
+<link rel="canonical" href="https://xinx-dev.github.io/fretbreaker/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="FretBreaker, a free music game for real instruments">
+<meta property="og:description" content="A free music game you play on a real guitar, bass, MIDI keyboard or electronic drum kit, with custom Rocksmith songs, Clone Hero charts and your own tabs.">
+<meta property="og:url" content="https://xinx-dev.github.io/fretbreaker/">
+<meta property="og:image" content="https://xinx-dev.github.io/fretbreaker/pics/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="pics/icon.png">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<div class="hero">
+<header class="top wrap"><a href="index.html"><img src="pics/logo.webp" width="900" height="641" alt="FretBreaker, home"></a><nav class="b" aria-label="Main"><a href="index.html" aria-current=page>The game</a><a href="how-to-play.html">How to play</a><a href="index.html#download">Download</a><a href="support.html">Support</a></nav></header>
+<div class="strips" role="group" aria-label="Pick an instrument">
+  <button class="strip" style="--c:var(--teal)" aria-pressed="true" data-color="var(--teal)" data-needs="You need a real guitar." data-text="Plug it in and play. FretBreaker hears which notes you hit, in any tuning, on 6, 7 or 8 strings."><video poster="clips/guitar.webp" preload="none" muted loop playsinline disablepictureinpicture tabindex="-1" aria-hidden="true"><source media="(max-width:700px)" src="clips/guitar-small.mp4" type="video/mp4"><source src="clips/guitar.mp4" type="video/mp4"></video><span class="tag b">Guitar</span></button>
+  <button class="strip" style="--c:var(--pink)" aria-pressed="false" data-color="var(--pink)" data-needs="You need a real bass." data-text="You play the real bass part, string by string and fret by fret, on a highway of its own."><video poster="clips/bass.webp" preload="none" muted loop playsinline disablepictureinpicture tabindex="-1" aria-hidden="true"><source media="(max-width:700px)" src="clips/bass-small.mp4" type="video/mp4"><source src="clips/bass.mp4" type="video/mp4"></video><span class="tag b">Bass</span></button>
+  <button class="strip" style="--c:var(--green)" aria-pressed="false" data-color="var(--green)" data-needs="You need a MIDI keyboard." data-text="You play the real notes with both hands, at Easy, Medium, Hard or Expert."><video poster="clips/piano.webp" preload="none" muted loop playsinline disablepictureinpicture tabindex="-1" aria-hidden="true"><source media="(max-width:700px)" src="clips/piano-small.mp4" type="video/mp4"><source src="clips/piano.mp4" type="video/mp4"></video><span class="tag b">Piano</span></button>
+  <button class="strip" style="--c:var(--violet)" aria-pressed="false" data-color="var(--violet)" data-needs="You need an electronic drum kit." data-text="Connect it over USB or MIDI. Levels go up to Expert+, with a second kick pedal."><video poster="clips/drums.webp" preload="none" muted loop playsinline disablepictureinpicture tabindex="-1" aria-hidden="true"><source media="(max-width:700px)" src="clips/drums-small.mp4" type="video/mp4"><source src="clips/drums.mp4" type="video/mp4"></video><span class="tag b">Drums</span></button>
+</div>
+</div>
+<main id="main">
+<section class="lead wrap" style="--c:var(--teal)">
+<button type="button" class="stop b" hidden>Pause videos</button>
+<h1 class="tilt">Your instrument.<br>Your songs.</h1>
+<div>
+<p class="says" aria-live="polite"><strong class="b">You need a real guitar.</strong> <span>Plug it in and play. FretBreaker hears which notes you hit, in any tuning, on 6, 7 or 8 strings.</span></p>
+<p>Plays <a href="#songs">custom Rocksmith songs, Clone Hero charts</a> and your own tabs.</p>
+<div class="get"><a class="btn" data-mine href="#all-downloads">Get FretBreaker</a><a class="b" href="#all-downloads">View all downloads</a></div>
+</div>
+</section>
+
+<section class="band" id="need"><div class="wrap sec">
+<h2>This takes a real instrument</h2>
+<p>No plastic guitars here. You learn the actual part, on the thing you'd play it on. One of these is enough to start.</p>
+<div class="cols gear">
+<article><img src="pics/dots-guitar.webp" width="598" height="1300" alt="" loading="lazy"><h3>Real guitar or bass</h3><p>Electric, or acoustic with a pickup. It connects through an audio interface.</p></article>
+<article><img src="pics/dots-piano.webp" width="1300" height="1219" alt="" loading="lazy"><h3>MIDI keyboard</h3><p>Any keyboard or digital piano with USB or MIDI. 49 keys fit every exercise.</p></article>
+<article><img src="pics/dots-drums.webp" width="1300" height="985" alt="" loading="lazy"><h3>Electronic drum kit</h3><p>Any kit with USB or MIDI. One kick pedal is enough up to Expert.</p></article>
+</div>
+<p style="margin-top:40px"><a class="b" href="how-to-play.html#need">See everything you need</a></p>
+</div></section>
+
+<section class="wrap sec" id="songs">
+<div class="half">
+<div><h2 class="tilt" style="--c:var(--violet);margin-bottom:44px">Bring your songs</h2>
+<dl class="kinds">
+<dt>Custom Rocksmith songs</dt><dd>Fan-made .psarc files open with their guitar and bass parts, tuning, tones, album cover and recording.</dd>
+<dt>Clone Hero charts</dt><dd>Point the game at your song folder. Drums work right away, and so do piano, vocals and real guitar parts where a chart has them.</dd>
+<dt>Guitar and bass tabs</dt><dd>Guitar Pro, text, PDF or a photo of a page. If you have the Clone Hero chart for that song, the tab plays along with its recording.</dd>
+</dl></div>
+<figure><img class="shot" src="pics/songs.webp" width="1440" height="810" alt="The song list in the game, grouped by tuning, with Import at the top right" loading="lazy"><figcaption>Your songs stay on your computer. Nothing is uploaded, and the game itself only comes with short example songs.</figcaption></figure>
+</div>
+<p style="margin-top:44px"><a class="b" href="how-to-play.html#songs">How to add songs</a></p>
+</section>
+
+<section class="band"><div class="wrap sec half">
+<div><h2>Sing it, too</h2><p style="margin-top:22px">Add a microphone and someone can take the vocals. Your voice is recorded onto the tape as you sing, above everyone else's highways.</p></div>
+<img class="shot" src="pics/wide-vocals.webp" width="1920" height="520" alt="The vocals tape: a white waveform running into teal note blocks" loading="lazy">
+</div></section>
+
+<section class="wrap sec">
+<h2>Made for learning</h2>
+<div class="cols">
+<div><h3>At your speed</h3><p>Slow a song down, loop the hard part, and speed it back up when your hands know it.</p></div>
+<div><h3>Between songs</h3><p>Scales, chords and 22 drum exercises, on the same highways as the songs.</p></div>
+<div><h3>Together</h3><p>Up to four people, on one computer or online. Everyone picks their own level.</p></div>
+</div>
+</section>
+
+<section class="band" id="download"><div class="wrap sec half" style="align-items:start">
+<div style="display:flex;flex-direction:column;gap:28px;align-items:flex-start"><h2 class="tilt" style="font-size:clamp(44px,6vw,84px)">Download</h2>
+<p>The whole game, for nothing. No account and no ads. New features go to backers first, then to everyone.</p>
+<div class="get"><a class="btn" data-mine href="#all-downloads">Get FretBreaker</a><span class="soft" data-version></span>
+<details class="all" id="all-downloads"><summary>View all downloads</summary>
+<ul><li><span class="b">Windows</span><a class="btn" data-link="windows">Download</a></li>
+<li><span class="b">Mac</span><a class="btn" data-link="mac">Download</a></li>
+<li><span class="b">Linux</span><a class="btn" data-link="linux">Download</a></li></ul></details></div></div>
+<dl class="facts"><dt>Computer</dt><dd>Windows, Mac or Linux</dd><dt>Guitar, bass</dt><dd>A real one, and an audio interface</dd><dt>Piano</dt><dd>A keyboard with USB or MIDI</dd><dt>Drums</dt><dd>An electronic kit with USB or MIDI</dd><dt>Vocals</dt><dd>Any microphone</dd><dt>Songs</dt><dd>Your own custom Rocksmith songs, Clone Hero charts and tabs</dd></dl>
+</div></section>
+
+<section class="wrap sec" style="display:flex;flex-wrap:wrap;gap:32px 64px;align-items:center;justify-content:space-between">
+<div style="flex:1 1 460px"><h2>Free, and it stays free</h2><p style="margin-top:20px;max-width:36em">If FretBreaker gets you playing, you can help pay for its development. Backers get new features before the free version does.</p></div><a class="btn" style="--c:var(--pink)" href="support.html">Support FretBreaker</a>
+</section>
+</main>
+<footer class="wrap"><div class="foot"><p>FretBreaker isn't connected to Rocksmith, Ubisoft, Clone Hero, Guitar Pro or Ultimate Guitar. Those names belong to their owners.</p><nav aria-label="More"><a href="how-to-play.html">How to play</a><a href="support.html">Support</a></nav></div></footer>
+<script src="site.js"></script>
+</body>
+</html>
